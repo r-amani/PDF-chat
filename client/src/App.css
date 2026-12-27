@@ -1,0 +1,29 @@
+.app { width: min(720px, 100%); height: 100vh; margin: 0 auto; padding: 32px 16px;
+  display: flex; flex-direction: column; gap: 14px; }
+header { text-align: center; }
+h1 { margin: 0; font-size: 2rem; color: #0f172a; }
+header p, .status, .empty { color: #64748b; margin: 6px 0 0; text-align: center; }
+
+.upload, .ask { display: flex; gap: 10px; }
+.picker, .ask input { flex: 1; min-width: 0; padding: 12px 16px; border-radius: 12px;
+  background: #ffffff; color: #1e293b; font: inherit; }
+.picker { border: 1px dashed #94a3b8; cursor: pointer; overflow: hidden;
+  white-space: nowrap; text-overflow: ellipsis; }
+.picker input { display: none; }
+.ask input { border: 1px solid #cbd5e1; outline: none; }
+.ask input:focus { border-color: #0d9488; }
+
+button { padding: 0 22px; border: 0; border-radius: 12px; background: #0d9488;
+  color: #ffffff; font: inherit; font-weight: 600; cursor: pointer; }
+button:disabled { opacity: 0.45; cursor: default; }
+
+.chat { flex: 1; overflow-y: auto; display: flex; flex-direction: column; gap: 12px;
+  padding: 16px; border: 1px solid #e2e8f0; border-radius: 16px; background: #ffffff;
+  box-shadow: 0 8px 24px rgba(15, 23, 42, 0.06); }
+.empty { margin: auto; }
+.bubble { max-width: 85%; padding: 10px 16px; border-radius: 16px; line-height: 1.6; }
+.bubble p, .bubble ul { margin: 4px 0; }
+.bubble ul { padding-left: 20px; }
+.user { align-self: flex-end; background: #ccfbf1; }
+.bot { align-self: flex-start; background: #f1f5f9; }
+.bubble { overflow-wrap: anywhere; }
